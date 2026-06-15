@@ -1,0 +1,10 @@
+{
+  "name": "BebidaJá - Delivery de Bebidas",
+  "short_name": "BebidaJá",
+  "description": "Delivery e frente de caixa de bebidas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f12",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait"
+}
